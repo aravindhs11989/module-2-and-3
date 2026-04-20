@@ -1,0 +1,7 @@
+{
+  "name": "Broken JSON Example",
+  "version": 1,
+  "enabled": true,
+  "items": ["alpha", "beta"],
+  "notes": "This file is intentionally invalid JSON"
+}
